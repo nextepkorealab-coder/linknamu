@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <rect width="160" height="160" fill="#1e1b4b"/>
+  <circle cx="118" cy="40" r="22" fill="#fde68a"/>
+  <circle cx="128" cy="33" r="19" fill="#1e1b4b"/>
+  <circle cx="30" cy="34" r="2" fill="#fff"/>
+  <circle cx="48" cy="18" r="1.5" fill="#fff"/>
+  <circle cx="138" cy="78" r="1.5" fill="#fff"/>
+  <!-- 망토와 어깨 -->
+  <path d="M20 160 C26 118 52 108 80 108 C108 108 134 118 140 160 Z" fill="#0f766e"/>
+  <!-- 얼굴 -->
+  <circle cx="80" cy="78" r="36" fill="#f2c29b"/>
+  <!-- 후드 머리와 눈가리개 -->
+  <path d="M44 78 C42 48 60 36 80 36 C100 36 118 48 116 78 C106 66 94 62 80 62 C66 62 54 66 44 78 Z" fill="#334155"/>
+  <path d="M46 72 Q80 60 114 72 Q112 90 96 88 Q86 86 80 80 Q74 86 64 88 Q48 90 46 72 Z" fill="#111827"/>
+  <ellipse cx="65" cy="76" rx="7" ry="4" fill="#fff"/>
+  <ellipse cx="95" cy="76" rx="7" ry="4" fill="#fff"/>
+  <path d="M68 98 Q80 104 93 96" fill="none" stroke="#7c2d12" stroke-width="3" stroke-linecap="round"/>
+  <!-- 별 문장 -->
+  <path d="M80 124 l4 9 10 1 -7.5 6.5 2.5 10 -9 -5.500 -9 5.500 2.500 -10 -7.500 -6.500 10 -1 Z" fill="#fbbf24"/>
+</svg>

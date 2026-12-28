@@ -1,25 +1,31 @@
-"use client";
-
 import type { LinkItem } from "@/data/profile";
 
-function recordClick(id: string) {
-  // 페이지를 벗어나도 전송되며, 실패해도 링크 이동을 막지 않는다.
-  navigator.sendBeacon(`/api/clicks/${encodeURIComponent(id)}`);
-}
+type Props = {
+  link: LinkItem;
+  count: number;
+  onVisit: () => void;
+};
 
-export default function LinkCard({ link }: { link: LinkItem }) {
+export default function LinkCard({ link, count, onVisit }: Props) {
   return (
     <a
       href={link.url}
       target="_blank"
       rel="noopener noreferrer"
-      onClick={() => recordClick(link.id)}
+      onClick={onVisit}
       onAuxClick={(event) => {
-        if (event.button === 1) recordClick(link.id);
+        if (event.button === 1) onVisit();
       }}
-      className="flex min-h-16 w-full items-center justify-center rounded-xl border border-stone-300 bg-white px-5 py-4 text-center font-medium transition-colors hover:border-green-700 hover:bg-green-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green-700 dark:border-stone-700 dark:bg-stone-800 dark:hover:border-green-400 dark:hover:bg-stone-700 dark:focus-visible:outline-green-400"
+      className="relative flex min-h-[4.25rem] w-full items-center justify-center rounded-3xl border border-white/70 bg-white/45 px-16 py-4 text-center font-semibold shadow-[0_8px_24px_-12px_rgba(154,82,44,0.28)] backdrop-blur-xl transition duration-200 hover:-translate-y-0.5 hover:bg-white/65 hover:shadow-[0_12px_28px_-12px_rgba(154,82,44,0.38)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-700 motion-reduce:transition-none motion-reduce:hover:translate-y-0 dark:border-white/10 dark:bg-white/[0.07] dark:hover:bg-white/[0.12] dark:focus-visible:outline-orange-300"
     >
+      <span aria-hidden="true" className="mr-2">
+        {link.emoji}
+      </span>
       {link.title}
+      <span className="absolute right-5 text-xs font-normal tabular-nums text-stone-500 dark:text-stone-400">
+        <span className="sr-only">, 클릭 </span>
+        {count.toLocaleString("ko-KR")}회
+      </span>
       <span className="sr-only"> (새 창에서 열림)</span>
     </a>
   );

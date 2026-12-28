@@ -8,18 +8,19 @@ export type Profile = {
 export type LinkItem = {
   id: string;
   title: string;
+  emoji: string;
   url: string;
 };
 
 export const profile: Profile = {
-  name: "김클로",
-  bio: "세계 최강 바이브코더",
-  image: "/profile.svg",
+  name: "김개발",
+  bio: "풀스택 개발자 | 요즘에는 AI 개발에 관심이 많아요",
+  image: "/night-hero.svg",
 };
 
-// TODO: 보여 주기용 더미 값입니다. 위의 프로필과 아래 링크를 실제 내용으로 바꿔 주세요.
+// TODO: 보여 주기용 더미 값입니다. 아래 링크를 실제 내용으로 바꿔 주세요.
 export const links: LinkItem[] = [
-  { id: "github", title: "GitHub", url: "https://example.com/github" },
-  { id: "linkedin", title: "LinkedIn", url: "https://example.com/linkedin" },
-  { id: "blog", title: "Blog", url: "https://example.com/blog" },
+  { id: "github", title: "GitHub", emoji: "💻", url: "https://example.com/github" },
+  { id: "linkedin", title: "LinkedIn", emoji: "💼", url: "https://example.com/linkedin" },
+  { id: "blog", title: "Blog", emoji: "✍️", url: "https://example.com/blog" },
 ];

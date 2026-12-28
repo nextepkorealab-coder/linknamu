@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { profile } from "@/data/profile";
+import "pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -23,7 +24,7 @@ export default function RootLayout({
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
-      <body className="bg-stone-50 text-stone-900 antialiased dark:bg-stone-900 dark:text-stone-50">
+      <body className="min-h-dvh text-stone-800 antialiased dark:text-orange-50">
         {children}
       </body>
     </html>

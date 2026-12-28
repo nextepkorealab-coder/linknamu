@@ -4,14 +4,26 @@
 
 :root {
   color-scheme: light;
+  /* 크림색에서 연한 살구색으로. 은은한 빛 번짐이 있어야 유리 카드가 살아난다. */
+  --page-background:
+    radial-gradient(60rem 32rem at 0% 0%, rgb(255 255 255 / 0.8), transparent 60%),
+    radial-gradient(36rem 36rem at 100% 45%, rgb(255 184 140 / 0.38), transparent 65%),
+    radial-gradient(34rem 34rem at 0% 85%, rgb(255 214 150 / 0.4), transparent 65%),
+    linear-gradient(170deg, #fffaf0 0%, #ffeedd 50%, #ffdcc6 100%);
 }
 
 .dark {
   color-scheme: dark;
+  --page-background:
+    radial-gradient(36rem 36rem at 100% 40%, rgb(194 98 62 / 0.24), transparent 65%),
+    radial-gradient(34rem 34rem at 0% 90%, rgb(180 125 60 / 0.18), transparent 65%),
+    linear-gradient(170deg, #1d1715 0%, #261b18 55%, #33201a 100%);
 }
 
 body {
-  font-family: "Pretendard", -apple-system, BlinkMacSystemFont,
-    "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+  background: var(--page-background);
+  font-family: "Pretendard Variable", Pretendard, -apple-system,
+    BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR",
+    sans-serif;
   word-break: keep-all;
 }
